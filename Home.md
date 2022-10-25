@@ -10,6 +10,7 @@ Após baixar e instalar essas ferramentas é só baixar o Projeto.
 ### Configuração. 
 Execute no terminal da pasta os seguintes Code:
 1. `composer install`.
+1. 1. Em caso de erro use: `composer update --ignore-platform-reqs`
 1. `npm install`.
 
 Essas configuração são importantes para a estrutura funcionar.
